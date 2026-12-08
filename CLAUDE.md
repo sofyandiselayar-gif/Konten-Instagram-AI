@@ -20,11 +20,13 @@ File ini adalah kerangka kerja proyek. Claude Code membaca file ini setiap kali 
 **Bio:**
 
 ```
-Trik AI biar kerja lebih cepat
-Prompt siap salin, semua dari HP
-Kerjaan 2 jam jadi 5 menit
-Template gratis di bawah
+> Belajar AI buat kerja nyata
+> Prompt siap salin, semua dari HP
+> Satu trik baru setiap hari
+> Mulai belajar AI di sini_
 ```
+
+Gaya terminal, serasi dengan logo F (dipilih 8 Des 2026, 121 karakter). Pilihan lain dan catatannya ada di `profil/profil.md`.
 
 **Penting:** akun ini memakai warna yang terinspirasi Claude, tapi bukan akun resmi Claude. Jangan pakai logo Claude (ikon bintang oranye) atau tulisan "Claude" sebagai logo atau identitas akun.
 
