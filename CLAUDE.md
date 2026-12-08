@@ -350,7 +350,7 @@ Bonus: 5 prompt gaya tulisan (santai, profesional, lucu, persuasif, singkat untu
 | 6 | terang | 05 — Laporan harian instan. Prompt: "Ubah catatan ini jadi laporan harian rapi dengan judul, poin kegiatan, dan kendala: [tempel catatan]" |
 | 7 | oranye | Judul: "Kamu paling butuh *nomor berapa?*" Paragraf: "Tulis angkanya di komentar. Yang paling banyak, saya bikin versi lengkapnya." |
 
-Catatan: klaim "Nomor 4 paling sering dipakai" harus diganti dengan pengalaman nyata atau dihapus kalau tidak benar.
+Catatan: paragraf slide 1 sudah diganti menjadi "Tinggal salin. Ganti bagian dalam kurung." (8 Des 2026).
 
 ### 004 — Foto Produk AI (seri: FOTO PRODUK AI, 5 slide)
 
@@ -382,7 +382,7 @@ Catatan: foto BEFORE, AFTER, dan tiga variasi harus diisi foto asli (produk tema
 | --- | --- | --- | --- |
 | 001 | Prompt supaya AI menulis seperti manusia | Trik cepat | Feed, story, bonus selesai |
 | 002 | Rapikan data Excel berantakan pakai AI | Trik cepat | Feed dan story selesai |
-| 003 | 5 prompt wajib untuk admin | Prompt siap salin | Naskah final |
+| 003 | 5 prompt wajib untuk admin | Prompt siap salin | Feed dan story selesai |
 | 004 | Foto produk dari HP jadi seperti foto studio | AI untuk UMKM | Feed, story, bonus selesai (foto contoh AI) |
 | 005 | Catatan rapat jadi daftar tugas | Trik cepat | Feed dan story selesai |
 | 006 | Bikin laporan bulanan dalam 3 menit | Before-after | Feed dan story selesai |

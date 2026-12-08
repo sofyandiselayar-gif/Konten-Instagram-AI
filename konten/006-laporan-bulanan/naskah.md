@@ -7,7 +7,7 @@
 - Hasil: catatan harian tersusun jadi laporan bulanan rapi (ringkasan, capaian, kendala, rencana).
 - Pemicu: save
 - Jadwal: Minggu 13 Des 2026 (akhir bulan sudah dekat)
-- Status: slide (feed 6 slide + story 3 frame, export/hd). Naskah disetujui 8 Des 2026. Tunggu: prompt dites di Claude
+- Status: slide (feed 6 slide + story 3 frame, export/hd). Naskah dan caption disetujui 8 Des 2026. Tunggu: prompt dites di Claude
 
 Catatan: backlog menulis "dalam 3 menit". Angka itu tidak dipakai di slide sampai prompt dites dan waktunya terbukti.
 

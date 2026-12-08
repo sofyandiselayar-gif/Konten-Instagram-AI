@@ -6,7 +6,7 @@
 - Masalah: foto produk dari HP terlihat seadanya dan sewa studio mahal.
 - Hasil: satu foto HP jadi beberapa gaya latar tanpa biaya studio.
 - Pemicu: komen kata kunci (FOTO)
-- Status: slide (feed 5 slide + story 3 frame, export/hd). Tunggu: caption disetujui
+- Status: slide (feed 5 slide + story 3 frame, export/hd). Caption disetujui 8 Des 2026
 
 ## Slide
 
@@ -34,8 +34,6 @@ Ganti latar jadi [suasana]. Pertahankan bentuk, warna, dan tulisan produk persis
 (Sudah dites pada foto contoh untuk 3 latar. Hasil bisa berbeda tiap kali dicoba.)
 
 ## Caption
-
-> Draf, belum disetujui.
 
 Foto produk dari HP, di meja dapur. Latarnya diganti pakai AI. (Foto di postingan ini adalah foto contoh.)
 

@@ -6,7 +6,7 @@
 - Masalah: catatan rapat berantakan, jadi tugas dan penanggung jawabnya tidak jelas.
 - Hasil: catatan berubah jadi tabel tugas, penanggung jawab, dan tenggat.
 - Pemicu: tag teman
-- Status: slide (feed 5 slide + story 3 frame, export/hd). Tunggu: caption disetujui, prompt dites di Claude
+- Status: slide (feed 5 slide + story 3 frame, export/hd). Caption disetujui 8 Des 2026. Tunggu: prompt dites di Claude
 
 ## Slide
 
@@ -25,8 +25,6 @@ Ubah catatan rapat ini jadi tabel: tugas, penanggung jawab, tenggat. Urutkan dar
 (Cek ulang di Claude sebelum posting.)
 
 ## Caption
-
-> Draf, belum disetujui.
 
 Catatan rapat yang ditulis cepat-cepat sering susah dibaca ulang, apalagi oleh orang lain.
 

@@ -6,7 +6,7 @@
 - Masalah: merapikan data Excel yang formatnya campur aduk makan waktu lama.
 - Hasil: data rapi dalam satu kali tempel ke AI, tinggal copy balik ke Excel.
 - Pemicu: kirim ke teman
-- Status: feed 6 slide + story 3 frame selesai (export/hd). Caption menunggu persetujuan.
+- Status: feed 6 slide + story 3 frame selesai (export/hd). Caption disetujui 8 Des 2026. Tunggu: prompt dites di Claude.
 
 ## Slide
 
@@ -26,8 +26,6 @@ Rapikan jadi tabel. Nama huruf kapital di awal, tanggal format DD/MM/YYYY, angka
 (Cek ulang di Claude sebelum posting.)
 
 ## Caption
-
-> Draf, belum disetujui.
 
 Dapat data dengan format nama, tanggal, dan angka yang beda-beda? Nggak perlu dirapikan satu per satu.
 

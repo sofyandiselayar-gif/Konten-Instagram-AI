@@ -7,7 +7,7 @@
 - Hasil: caption yang menyebut masalah pembeli, satu alasan nyata, dan satu ajakan.
 - Pemicu: kirim ke teman
 - Jadwal: Jumat 11 Des 2026, sehari sebelum 12.12
-- Status: slide (feed 6 slide + story 3 frame, export/hd). Naskah disetujui 8 Des 2026. Tunggu: prompt dites di Claude
+- Status: slide (feed 6 slide + story 3 frame, export/hd). Naskah dan caption disetujui 8 Des 2026. Tunggu: prompt dites di Claude
 
 Produk contoh: nastar dalam toples, sama dengan produk di konten 004, supaya dua konten UMKM minggu ini saling nyambung. Semua nama dan harga adalah data contoh.
 

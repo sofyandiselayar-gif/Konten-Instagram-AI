@@ -6,7 +6,7 @@
 - Masalah: tulisan dari AI terdengar kaku dan ketahuan buatan AI.
 - Hasil: satu tambahan perintah bikin tulisan terdengar seperti orang ngobrol.
 - Pemicu: komen kata kunci (NATURAL)
-- Status: feed, story, dan bonus (teks DM + kartu) selesai. Caption menunggu persetujuan.
+- Status: feed, story, dan bonus (teks DM + kartu) selesai. Caption disetujui 8 Des 2026. Tunggu: prompt dites di Claude.
 
 ## Slide
 
@@ -26,8 +26,6 @@ Tulis seperti ngobrol dengan teman. Kalimat pendek. Jangan pakai kata 'dijamin',
 (Cek ulang di Claude sebelum posting.)
 
 ## Caption
-
-> Draf, belum disetujui.
 
 Caption dari AI sering terdengar kayak iklan pasaran. Masalahnya bukan di AI, tapi di perintah yang kita kasih.
 
