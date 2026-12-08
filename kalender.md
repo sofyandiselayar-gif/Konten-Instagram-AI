@@ -23,5 +23,5 @@ Pola: trik cepat → prompt siap salin → trik cepat → before-after → AI un
 
 | Urutan | Konten | Pilar | Tanggal posting | Status | Catatan |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 007-caption-jualan | AI untuk UMKM | Jum 11 Des 2026 | naskah | menunggu persetujuan |
-| 7 | 006-laporan-bulanan | Before-after | Min 13 Des 2026 | naskah | menunggu persetujuan |
+| 6 | 007-caption-jualan | AI untuk UMKM | Jum 11 Des 2026 | slide | Feed 6 slide + story 3 frame (export/hd). Tunggu: prompt dites di Claude |
+| 7 | 006-laporan-bulanan | Before-after | Min 13 Des 2026 | slide | Feed 6 slide + story 3 frame (export/hd). Tunggu: prompt dites di Claude |
