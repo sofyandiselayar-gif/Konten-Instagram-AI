@@ -12,7 +12,7 @@ File ini adalah kerangka kerja proyek. Claude Code membaca file ini setiap kali 
 | --- | --- |
 | Nama akun | @kerjapakai_ai_01 |
 | Nama tampilan | Trik AI untuk Kerja |
-| Logo (foto profil) | E. Orbit: monogram kp krem dengan cincin orbit clay di latar ink (`profil/export/hd/logo-05.png`) |
+| Logo (foto profil) | F. Piksel LED: huruf AI dari kotak clay + kursor cream di latar ink (`profil/export/hd/logo-06.png`). Sampul sorotan memakai gaya piksel yang sama. |
 | Bahasa konten | Bahasa Indonesia santai, tetap sopan (pakai "kamu") |
 | Format | Foto saja: carousel 1080 × 1350 px. Tidak ada video. |
 | Alat AI yang dipakai di konten | Claude (claude.ai) |

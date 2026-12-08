@@ -46,7 +46,7 @@ Follow untuk trik besok
 
 ## 3. Foto profil (logo)
 
-**Dipilih (8 Des 2026): E. Orbit, `profil/export/hd/logo-05.png`.**
+**Dipilih (8 Des 2026): F. Piksel LED, `profil/export/hd/logo-06.png`.**
 
 Pilih satu dari enam. Ukuran 1080 × 1080, Instagram memotongnya jadi lingkaran.
 
@@ -70,9 +70,11 @@ Logo tidak memakai ikon atau nama Claude, sesuai aturan bagian 1.
 
 | Urutan | Nama sorotan | Sampul | Isi |
 | --- | --- | --- | --- |
-| 1 | Mulai di sini | `sorotan-01.png` (panah) | `story-01.png` sampai `story-04.png` (perkenalan akun) |
-| 2 | Prompt | `sorotan-02.png` (salin) | Story frame prompt dari setiap konten (mulai dari 001 dan 002) |
-| 3 | UMKM | `sorotan-03.png` (tas belanja) | Story dari konten pilar AI untuk UMKM (004, 007, dan seterusnya) |
+| 1 | Mulai di sini | `sorotan-01.png` (panah piksel) | `story-01.png` sampai `story-04.png` (perkenalan akun) |
+| 2 | Prompt | `sorotan-02.png` (kursor `>_` piksel) | Story frame prompt dari setiap konten (mulai dari 001 dan 002) |
+| 3 | UMKM | `sorotan-03.png` (tas belanja piksel) | Story dari konten pilar AI untuk UMKM (004, 007, dan seterusnya) |
+
+Sampul sorotan bergaya piksel oranye di latar hitam, serasi dengan logo F.
 
 Cara membuat sorotan dengan sampul:
 
