@@ -46,6 +46,8 @@ Follow untuk trik besok
 
 ## 3. Foto profil (logo)
 
+**Dipilih (8 Des 2026): E. Orbit, `profil/export/hd/logo-05.png`.**
+
 Pilih satu dari enam. Ukuran 1080 × 1080, Instagram memotongnya jadi lingkaran.
 
 | File | Pilihan | Keterangan |
