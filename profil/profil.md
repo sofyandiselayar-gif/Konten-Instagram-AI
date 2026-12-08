@@ -44,7 +44,20 @@ Trik baru setiap hari
 Follow untuk trik besok
 ```
 
-### Pilihan bio dengan ajakan belajar AI (8 Des 2026)
+### Bio terpilih: gaya F, terminal (8 Des 2026)
+
+Dipilih untuk dipasang. Nuansanya sama dengan logo F (Piksel LED): tanda `>` dan kursor `_` seperti layar perintah. 121 karakter.
+
+```
+> Belajar AI buat kerja nyata
+> Prompt siap salin, semua dari HP
+> Satu trik baru setiap hari
+> Mulai belajar AI di sini_
+```
+
+Cara pasang: salin empat baris di atas ke kolom Bio, tekan enter di akhir tiap baris. Tanda `>` dan `_` diketik biasa dari keyboard HP.
+
+### Pilihan bio dengan ajakan belajar AI (8 Des 2026, tidak dipakai)
 
 A, 130 karakter (rekomendasi):
 ```
