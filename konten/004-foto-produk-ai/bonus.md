@@ -1,7 +1,7 @@
 # Bonus 004 — 10 prompt latar foto produk
 
 Dijanjikan di slide 5: "Punya jualan? Komen FOTO. Saya kirim 10 prompt latar foto produk lewat DM."
-Kirim teks DM di bawah ke setiap yang komen FOTO.
+Kirim teks DM di bawah ke setiap yang komen FOTO, lalu kirim dua kartu gambar `export/hd/bonus-01.png` dan `bonus-02.png` supaya mudah disimpan.
 
 Status: siap kirim. Pola prompt (latar + kalimat "Pertahankan ...") sudah dites pada foto contoh konten ini untuk 3 latar (kayu dan daun, marmer putih, suasana kafe). Tujuh latar lainnya memakai pola yang sama; coba sekali di aplikasi AI sebelum dikirim.
 
