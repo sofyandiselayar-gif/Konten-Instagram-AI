@@ -44,6 +44,32 @@ Trik baru setiap hari
 Follow untuk trik besok
 ```
 
+### Pilihan bio dengan ajakan belajar AI (8 Des 2026)
+
+A, 130 karakter (rekomendasi):
+```
+Belajar AI buat kerja, bukan buat gaya
+Prompt siap salin, semua dari HP
+Trik baru setiap hari
+Yuk, mulai belajar AI bareng di sini
+```
+
+B, 144 karakter:
+```
+Belajar AI dari nol, langsung dipakai kerja
+Satu trik, satu hasil, semua dari HP
+Prompt siap salin setiap hari
+Follow dan mulai belajar hari ini
+```
+
+C, 133 karakter:
+```
+Kerja lebih ringan dengan AI
+Belajar pelan-pelan, satu trik sehari
+Prompt siap salin, cukup dari HP
+Yuk, mulai belajar bareng di sini
+```
+
 ## 3. Foto profil (logo)
 
 **Dipilih (8 Des 2026): F. Piksel LED, `profil/export/hd/logo-06.png`.**
