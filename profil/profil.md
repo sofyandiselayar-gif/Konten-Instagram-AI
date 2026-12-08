@@ -35,7 +35,7 @@ Dua catatan sebelum dipakai:
 - **"Kerjaan 2 jam jadi 5 menit"** adalah angka. Aturan bagian 5 melarang angka karangan. Kalau belum ada contoh nyata, pakai baris pengganti: `Trik baru setiap hari`.
 - **"Template gratis di bawah"** baru dipasang setelah link file gratis ada. Sebelum itu, ganti dengan `Follow untuk trik besok`.
 
-Bio yang aman dipakai hari ini (106 karakter):
+Bio yang aman dipakai hari ini (109 karakter):
 
 ```
 Trik AI biar kerja lebih cepat
