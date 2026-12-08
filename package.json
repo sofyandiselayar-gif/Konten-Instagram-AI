@@ -1,0 +1,11 @@
+{
+  "name": "kerjapakai-ai",
+  "private": true,
+  "description": "Konten carousel Instagram @kerjapakai.ai (lihat CLAUDE.md)",
+  "scripts": {
+    "export": "node scripts/export.js"
+  },
+  "dependencies": {
+    "playwright": "*"
+  }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Komponen slide @kerjapakai.ai</title>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="slide.css">
+<style>
+  /* khusus halaman contoh: slide ditumpuk ke bawah */
+  body.galeri { background: #B1ADA1; padding: 40px; display: flex; flex-direction: column; gap: 40px; align-items: center; }
+  .judul-contoh { font: 700 28px "Source Serif 4", serif; letter-spacing: 3px; text-transform: uppercase; color: #141413; }
+</style>
+</head>
+<body class="galeri">
+
+<!-- =========================================================
+     Salin satu blok <div class="slide ..."> ke slides/NN.html.
+     Di file slide, pindahkan kelas tema ke <body> dan hapus kelas "galeri".
+     Bar progres: satu <span> per slide, kelas "on" sampai slide saat ini.
+     ========================================================= -->
+
+<p class="judul-contoh">badge + title + paragraph (tema oranye, sampul)</p>
+<div class="slide oranye">
+  <div class="progress"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="meta"><span>TRIK AI #01</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <span class="badge">Kesalahan paling umum</span>
+    <h1 class="title sampul">Berhenti pakai AI <span class="hl">kayak gini</span>.</h1>
+    <p class="paragraph">Tulisanmu jadi kaku kayak robot. Satu kalimat ini mengubah semuanya.</p>
+  </main>
+  <div class="footer"><span>1/6</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">kicker (salah) + chat + paragraph</p>
+<div class="slide terang">
+  <div class="progress"><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div>
+  <div class="meta"><span>TRIK AI #01</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <span class="kicker salah">Yang biasa orang lakukan</span>
+    <div class="chat">
+      <div class="bubble user">Buatkan caption promosi kopi.</div>
+      <div class="bubble ai">Nikmati kopi terbaik kami yang dijamin memberikan pengalaman tak terlupakan! Solusi sempurna untuk hari Anda.</div>
+    </div>
+    <p class="paragraph">Kaku. Lebay. Ketahuan banget buatan AI.</p>
+  </main>
+  <div class="footer"><span>2/6</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">kicker + prompt + paragraph</p>
+<div class="slide terang">
+  <div class="progress"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div>
+  <div class="meta"><span>TRIK AI #01</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <span class="kicker">Tambahkan ini</span>
+    <div class="prompt">
+      <span class="label">Salin prompt ini</span>
+      <p>Tulis seperti ngobrol dengan teman. Kalimat pendek. Jangan pakai kata 'dijamin', 'terbaik', atau 'solusi'. Masukkan satu detail nyata.</p>
+    </div>
+    <p class="paragraph">Screenshot slide ini.</p>
+  </main>
+  <div class="footer"><span>4/6</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">kicker + compare</p>
+<div class="slide terang">
+  <div class="progress"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div>
+  <div class="meta"><span>TRIK AI #01</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <span class="kicker">Hasilnya</span>
+    <div class="compare">
+      <div class="card"><span class="label">✕ Sebelum</span>Nikmati kopi terbaik kami yang dijamin memberikan pengalaman tak terlupakan!</div>
+      <div class="card sesudah"><span class="label">✓ Sesudah</span>Pagi ini kami seduh pakai gula aren. Manisnya pas, nggak bikin eneg. Mampir sebelum jam 9, masih hangat.</div>
+    </div>
+  </main>
+  <div class="footer"><span>5/6</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">kicker (salah) + table.sebelum + paragraph</p>
+<div class="slide terang">
+  <div class="progress"><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div>
+  <div class="meta"><span>TRIK AI #02</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <span class="kicker salah">Pasti pernah dapat data kayak gini</span>
+    <table class="table sebelum">
+      <tr><th>Nama</th><th>Tanggal</th><th>Total</th></tr>
+      <tr><td>budi santoso</td><td>3-12-26</td><td>150.000</td></tr>
+      <tr><td>SITI aminah</td><td>2026/12/04</td><td>75000</td></tr>
+      <tr><td>andi</td><td>5 Des 2026</td><td>1.200.000</td></tr>
+    </table>
+    <p class="paragraph">Biasanya habis satu jam cuma buat merapikan.</p>
+  </main>
+  <div class="footer"><span>2/6</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">number + title.sub + prompt</p>
+<div class="slide terang">
+  <div class="progress"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div>
+  <div class="meta"><span>PROMPT ADMIN</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <div class="number">02</div>
+    <h2 class="title sub">Rangkum chat 200 pesan.</h2>
+    <div class="prompt">
+      <span class="label">Salin prompt ini</span>
+      <p>Rangkum percakapan ini jadi 5 poin penting dan daftar yang harus saya kerjakan: [tempel chat]</p>
+    </div>
+  </main>
+  <div class="footer"><span>3/7</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">title + notes (tema oranye)</p>
+<div class="slide oranye">
+  <div class="progress"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+  <div class="meta"><span>TRIK AI #05</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <h1 class="title sampul">Habis rapat, catatanmu <span class="hl">kayak gini?</span></h1>
+    <div class="notes">rapat 8/12
+- laporan bln ini -> dina, jumat?
+- cek stok gudang (andi)
+- vendor blm bls, follow up
+- promo akhir thn?? tanya bos</div>
+  </main>
+  <div class="footer"><span>1/5</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">title + grid3 (foto)</p>
+<div class="slide terang">
+  <div class="progress"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div>
+  <div class="meta"><span>FOTO PRODUK AI</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <h2 class="title">Satu foto. <span class="hl">Tiga gaya</span>. Nol biaya studio.</h2>
+    <div class="grid3">
+      <figure><div class="photo"></div><figcaption>Kayu dan daun</figcaption></figure>
+      <figure><div class="photo"></div><figcaption>Marmer putih</figcaption></figure>
+      <figure><div class="photo"></div><figcaption>Suasana kafe</figcaption></figure>
+    </div>
+  </main>
+  <div class="footer"><span>3/5</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">kicker + photo (BEFORE)</p>
+<div class="slide oranye">
+  <div class="progress"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+  <div class="meta"><span>FOTO PRODUK AI</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <span class="kicker">Foto pakai HP, di meja dapur</span>
+    <div class="photo"><span class="tag">Before</span><!-- <img src="../foto/before.jpg" alt=""> --></div>
+  </main>
+  <div class="footer"><span>1/5</span><span class="btn">Geser →</span></div>
+</div>
+
+<p class="judul-contoh">slide terakhir: title + paragraph, tombol follow</p>
+<div class="slide oranye">
+  <div class="progress"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+  <div class="meta"><span>TRIK AI #01</span><span class="akun">@kerjapakai.ai</span></div>
+  <main class="content">
+    <h1 class="title sampul">Simpan sekarang. Kamu bakal <span class="hl">butuh ini</span> besok.</h1>
+    <p class="paragraph">Komen NATURAL, saya kirim 5 prompt gaya tulisan lainnya.</p>
+  </main>
+  <div class="footer"><span>6/6</span><span class="btn">Follow untuk trik besok</span></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,321 @@
+/* =========================================================
+   @kerjapakai.ai — gaya bersama semua slide (CLAUDE.md bagian 6 & 7)
+   Pakai di setiap slide:
+   <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="../../../template/slide.css">
+   <body class="oranye"> atau <body class="terang">
+   Jangan menambah warna di luar token di bawah.
+   ========================================================= */
+
+:root {
+  --clay: #D97757;
+  --cream: #F4F3EE;
+  --gray: #B1ADA1;
+  --white: #FFFFFF;
+  --ink: #141413;
+  --ink-soft: #5E5D59;
+
+  /* warna "aksen" berubah per tema */
+  --accent: var(--clay);
+  --bg: var(--cream);
+  --text: var(--ink);
+  --text-soft: var(--ink-soft);
+
+  --font-judul: "Abril Fatface", Georgia, serif;
+  --font-isi: "Source Serif 4", Georgia, serif;
+
+  --gap: 44px;
+  --radius: 32px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body:not(.galeri) {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+}
+html:has(body.galeri) { width: auto; height: auto; overflow: visible; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-isi);
+  font-size: 44px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Tema ---------- */
+body.terang, .slide.terang {
+  --bg: var(--cream);
+  --accent: var(--clay);
+  --text-soft: var(--ink-soft);
+}
+
+/* Di tema oranye semua elemen yang biasanya clay berubah jadi ink */
+body.oranye, .slide.oranye {
+  --bg: var(--clay);
+  --accent: var(--ink);
+  --text-soft: var(--ink);
+}
+
+/* ---------- Kerangka slide ---------- */
+.slide {
+  background: var(--bg);
+  color: var(--text);
+  width: 1080px;
+  height: 1350px;
+  padding: 64px 80px 72px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.progress {
+  display: flex;
+  gap: 10px;
+}
+.progress span {
+  flex: 1;
+  height: 8px;
+  border-radius: 8px;
+  background: var(--gray);
+}
+.oranye .progress span { background: rgba(20, 20, 19, 0.22); }
+.progress span.on { background: var(--accent); }
+
+.meta {
+  margin-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.meta .akun { text-transform: none; letter-spacing: 1px; }
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--gap);
+  min-height: 0;
+  padding: 44px 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 700;
+}
+.btn {
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 999px;
+  padding: 18px 38px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* ---------- Komponen ---------- */
+
+/* badge: pil bergaris 3 px, teks kapital */
+.badge {
+  align-self: flex-start;
+  border: 3px solid var(--accent);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 10px 28px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* kicker: label kapital kecil. default clay (positif), .salah = ink */
+.kicker {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.kicker.salah { color: var(--ink); }
+
+/* title: Abril Fatface, kata kunci distabilo */
+.title {
+  font-family: var(--font-judul);
+  font-weight: 400;
+  font-size: 96px;
+  line-height: 1.12;
+  color: var(--text);
+}
+.title.sampul { font-size: 124px; }
+.title.sub { font-size: 72px; }
+
+/* stabilo: terang = latar clay teks putih, oranye = latar ink teks putih */
+.hl {
+  background: var(--accent);
+  color: var(--white);
+  padding: 0 14px;
+  border-radius: 10px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* paragraph */
+.paragraph { font-size: 44px; line-height: 1.45; color: var(--text-soft); }
+.paragraph.ink { color: var(--ink); }
+
+/* prompt: kotak ink, label clay, teks putih */
+.prompt {
+  background: var(--ink);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 48px 52px;
+}
+.prompt .label {
+  display: block;
+  color: var(--clay);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+.prompt p { font-size: 42px; font-weight: 600; line-height: 1.4; }
+
+/* chat: pengguna kanan (ink), AI kiri (white, garis gray) */
+.chat { display: flex; flex-direction: column; gap: 24px; }
+.bubble {
+  max-width: 82%;
+  border-radius: 32px;
+  padding: 28px 34px;
+  font-size: 35px;
+  line-height: 1.4;
+}
+.bubble.user {
+  align-self: flex-end;
+  background: var(--ink);
+  color: var(--white);
+  border-bottom-right-radius: 10px;
+}
+.bubble.ai {
+  align-self: flex-start;
+  background: var(--white);
+  color: var(--ink);
+  border: 3px solid var(--gray);
+  border-bottom-left-radius: 10px;
+}
+
+/* compare: dua kartu putih SEBELUM / SESUDAH */
+.compare { display: flex; flex-direction: column; gap: 28px; }
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 3px solid var(--gray);
+  padding: 34px 40px;
+  font-size: 36px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.card .label {
+  display: block;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: var(--ink);
+}
+.card.sesudah { border-color: var(--clay); }
+.card.sesudah .label { color: var(--clay); }
+
+/* table: header ink teks putih; .sebelum = header gray teks ink */
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--white);
+  border-radius: 28px;
+  overflow: hidden;
+  font-size: 34px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.table th {
+  background: var(--ink);
+  color: var(--white);
+  text-align: left;
+  font-weight: 700;
+  padding: 22px 24px;
+}
+.table td {
+  padding: 20px 24px;
+  border-top: 2px solid var(--cream);
+}
+.table.sebelum th { background: var(--gray); color: var(--ink); }
+.table tr.jumlah td { font-weight: 700; }
+
+/* notes: catatan HP sedikit miring */
+.notes {
+  background: var(--white);
+  color: var(--ink);
+  border-radius: 28px;
+  padding: 40px 44px;
+  font-size: 36px;
+  line-height: 1.5;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 18px 0 rgba(20, 20, 19, 0.12);
+  white-space: pre-line;
+}
+
+/* number: angka besar clay + subjudul + prompt */
+.number {
+  font-family: var(--font-judul);
+  font-size: 180px;
+  line-height: 0.9;
+  color: var(--clay);
+}
+
+/* photo: kotak foto dengan label pil BEFORE/AFTER */
+.photo {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  border-radius: var(--radius);
+  border: 4px dashed var(--gray);
+  background: var(--white) center / cover no-repeat;
+  overflow: hidden;
+}
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo .tag {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.photo .tag.after { background: var(--clay); }
+
+/* grid3: tiga kotak foto berjajar */
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid3 figure { display: flex; flex-direction: column; gap: 14px; }
+.grid3 .photo { flex: none; aspect-ratio: 3 / 4; }
+.grid3 figcaption {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-soft);
+}

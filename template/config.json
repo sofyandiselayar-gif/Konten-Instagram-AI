@@ -1,0 +1,29 @@
+{
+  "akun": "@kerjapakai.ai",
+  "nama_tampilan": "Trik AI untuk Kerja",
+  "bahasa": "Bahasa Indonesia santai, tetap sopan (pakai \"kamu\")",
+  "format": {
+    "jenis": "carousel",
+    "lebar": 1080,
+    "tinggi": 1350,
+    "deviceScaleFactor": 1
+  },
+  "warna": {
+    "clay": "#D97757",
+    "cream": "#F4F3EE",
+    "gray": "#B1ADA1",
+    "white": "#FFFFFF",
+    "ink": "#141413",
+    "ink-soft": "#5E5D59"
+  },
+  "font": {
+    "judul": { "nama": "Abril Fatface", "berat": [400] },
+    "isi": { "nama": "Source Serif 4", "berat": [400, 600, 700] },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap"
+  },
+  "tombol": {
+    "geser": "Geser",
+    "terakhir": "Follow untuk trik besok"
+  },
+  "hashtag_dasar": ["#trikai", "#promptai", "#belajarai", "#claudeai", "#kerjacerdas"]
+}
