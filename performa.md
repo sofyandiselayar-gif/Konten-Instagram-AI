@@ -1,4 +1,4 @@
-# Performa konten @kerjapakai.ai
+# Performa konten @kerjapakai_ai_01
 
 Isi 7 hari setelah posting (CLAUDE.md bagian 9, langkah 8).
 Setiap minggu, topik dengan save dan share terbanyak dibuat lanjutannya.

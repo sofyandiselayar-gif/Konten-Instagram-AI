@@ -1,8 +1,8 @@
-# Proyek Konten Instagram Trik AI (@kerjapakai.ai)
+# Proyek Konten Instagram Trik AI (@kerjapakai_ai_01)
 
 File ini adalah kerangka kerja proyek. Claude Code membaca file ini setiap kali dijalankan di folder proyek, jadi semua aturan di sini berlaku untuk setiap konten yang dibuat.
 
-> Nama akun **@kerjapakai.ai** masih sementara. Kalau berganti, ubah di bagian "Identitas" dan di `template/config.json`.
+> Nama akun **@kerjapakai_ai_01** (ditetapkan 8 Des 2026). Kalau berganti, ubah di bagian "Identitas", di `template/config.json`, dan di semua file HTML konten, lalu export ulang.
 
 ---
 
@@ -10,7 +10,7 @@ File ini adalah kerangka kerja proyek. Claude Code membaca file ini setiap kali 
 
 | Item | Isi |
 | --- | --- |
-| Nama akun | @kerjapakai.ai |
+| Nama akun | @kerjapakai_ai_01 |
 | Nama tampilan | Trik AI untuk Kerja |
 | Bahasa konten | Bahasa Indonesia santai, tetap sopan (pakai "kamu") |
 | Format | Foto saja: carousel 1080 × 1350 px. Tidak ada video. |
@@ -164,7 +164,7 @@ Link Google Fonts:
 ```
 ┌───────────────────────────────┐
 | ==== ==== ==== ==== ==== ==== |  bar progres (1 segmen per slide)
-| TRIK AI #01      @kerjapakai.ai|  nama seri (kiri), akun (kanan)
+| TRIK AI #01      @kerjapakai_ai_01|  nama seri (kiri), akun (kanan)
 |                               |
 |                               |
 |       ISI SLIDE               |  rata tengah vertikal
@@ -207,6 +207,7 @@ kerjapakai-ai/
 ├── CLAUDE.md                 # file ini
 ├── kalender.md               # jadwal posting dan status konten
 ├── performa.md               # catatan save, share, komentar, follow
+├── profil/                   # kit profil: logo, sampul sorotan, story "Mulai di sini", profil.md
 ├── template/
 │   ├── config.json           # nama akun, warna, font
 │   ├── slide.css             # gaya bersama semua slide

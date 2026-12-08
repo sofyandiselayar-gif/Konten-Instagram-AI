@@ -28,7 +28,7 @@ Mulai dari masalah yang dirasakan pembaca. Sebut satu manfaat nyata dari produk 
 5. SINGKAT UNTUK WHATSAPP
 Tulis untuk dikirim lewat WhatsApp ke pelanggan bernama [nama]. Maksimal 3 kalimat pendek. Langsung ke inti, tanpa salam panjang.
 
-Simpan pesan ini supaya gampang dicari lagi. Trik berikutnya ada di @kerjapakai.ai.
+Simpan pesan ini supaya gampang dicari lagi. Trik berikutnya ada di @kerjapakai_ai_01.
 
 ---
 

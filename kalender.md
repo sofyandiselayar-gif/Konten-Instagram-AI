@@ -1,4 +1,4 @@
-# Kalender posting @kerjapakai.ai
+# Kalender posting @kerjapakai_ai_01
 
 Target 4–5 carousel per minggu (CLAUDE.md bagian 14).
 
