@@ -6,6 +6,7 @@
 //
 // slides/NN.html -> export/NN.png        (feed 1080x1350)
 // story/NN.html  -> export/story-NN.png  (story 1080x1920)
+// bonus/NN.html  -> export/bonus-NN.png  (kartu bonus DM 1080x1920)
 // --hd: render 2x (2160 px), diperkecil ke 1080 px dengan Lanczos + penajaman ringan
 //       lewat scripts/hd.py, disimpan di export/hd/ (butuh python3 + Pillow).
 
@@ -17,6 +18,7 @@ const { chromium } = require('playwright');
 const FORMAT = [
   { folder: 'slides', awalan: '', lebar: 1080, tinggi: 1350 },
   { folder: 'story', awalan: 'story-', lebar: 1080, tinggi: 1920 },
+  { folder: 'bonus', awalan: 'bonus-', lebar: 1080, tinggi: 1920 },
 ];
 
 async function siapkanHalaman(page, url) {

@@ -340,3 +340,40 @@ html:has(body.story), body.story { width: 1080px; height: 1920px; }
   font-weight: 600;
   color: var(--text-soft);
 }
+
+/* Kotak foto: teks pengganti tampil selama file foto belum ada.
+   <div class="photo"><span class="kosong">Foto BEFORE</span><img src="../foto/before.jpg" onerror="this.remove()" alt=""><span class="tag">Before</span></div> */
+.photo .kosong {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.photo img { position: absolute; inset: 0; z-index: 1; }
+.photo .tag { z-index: 2; }
+
+/* Daftar singkat (story) */
+.daftar { display: flex; flex-direction: column; gap: 18px; font-size: 40px; font-weight: 600; }
+.daftar span { color: var(--accent); font-family: var(--font-judul); font-weight: 400; margin-right: 18px; }
+
+/* Kartu bonus DM 1080x1920: <body class="story bonus terang">. Tidak perlu zona aman story. */
+.bonus .slide { padding: 110px 80px 100px; }
+.bonus .content { justify-content: center; padding: 0; gap: 26px; }
+.bonus .title { font-size: 84px; }
+.bonus .paragraph { font-size: 36px; }
+.bonus .gaya { background: var(--ink); color: var(--white); border-radius: 28px; padding: 26px 36px; }
+.bonus .gaya b {
+  display: block;
+  color: var(--clay);
+  font-size: 26px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.bonus .gaya p { font-size: 31px; font-weight: 600; line-height: 1.36; }
