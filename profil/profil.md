@@ -46,13 +46,21 @@ Follow untuk trik besok
 
 ## 3. Foto profil (logo)
 
-Pilih satu dari tiga. Ukuran 1080 × 1080, Instagram memotongnya jadi lingkaran.
+Pilih satu dari enam. Ukuran 1080 × 1080, Instagram memotongnya jadi lingkaran.
 
 | File | Pilihan | Keterangan |
 | --- | --- | --- |
 | `logo-01.png` | A. Monogram "kp." | Huruf kp putih di latar clay, titik hitam. Paling mirip warna sampul postingan. |
 | `logo-02.png` | B. "AI" distabilo | Kotak hitam bertulisan AI, sama seperti gaya stabilo di slide. Paling jelas soal isi akun. |
 | `logo-03.png` | C. "kp" dengan kursor | Latar hitam, kp krem, kursor clay seperti sedang mengetik prompt. Paling menonjol di antara foto profil lain. |
+
+Pilihan futuristik (latar hitam, gaya teknologi):
+
+| File | Pilihan | Keterangan |
+| --- | --- | --- |
+| `logo-04.png` | D. Kursor terminal | Tanda `>` oranye dan kursor krem seperti layar perintah, dalam cincin titik-titik. Paling terbaca di ukuran kecil. |
+| `logo-05.png` | E. Orbit | Monogram kp dengan cincin orbit oranye dan satu titik krem. Paling bergaya "teknologi". |
+| `logo-06.png` | F. Piksel LED | Huruf AI dari kotak-kotak oranye seperti papan LED, ditutup kursor krem. Paling jelas soal isi akun. |
 
 Logo tidak memakai ikon atau nama Claude, sesuai aturan bagian 1.
 
