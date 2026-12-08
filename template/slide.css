@@ -320,3 +320,23 @@ body.oranye, .slide.oranye {
   text-align: center;
   color: var(--text-soft);
 }
+
+/* ---------- Story 1080x1920 ----------
+   <body class="story oranye"> atau <body class="story terang">
+   Zona aman Instagram: 250 px atas, 350 px bawah, sisi kanan dikosongkan sedikit. */
+html:has(body.story), body.story { width: 1080px; height: 1920px; }
+.story .slide {
+  height: 1920px;
+  padding: 250px 140px 350px 80px;
+}
+.story .meta { margin-top: 0; }
+.story .content { justify-content: flex-start; padding-top: 90px; }
+.story .ruang-stiker {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-end;
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--text-soft);
+}
