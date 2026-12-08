@@ -160,7 +160,8 @@ body.oranye, .slide.oranye {
 
 /* stabilo: terang = latar clay teks putih, oranye = latar ink teks putih */
 .hl {
-  background: var(--accent);
+  /* latar dimulai sedikit di bawah atas kotak supaya ekor huruf baris di atasnya tidak tertutup */
+  background: linear-gradient(to bottom, transparent 14%, var(--accent) 14%);
   color: var(--white);
   padding: 0 14px;
   border-radius: 10px;

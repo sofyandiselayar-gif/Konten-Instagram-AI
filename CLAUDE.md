@@ -378,7 +378,7 @@ Catatan: foto BEFORE, AFTER, dan tiga variasi harus diisi foto asli (produk tema
 
 | No | Ide | Pilar | Status |
 | --- | --- | --- | --- |
-| 001 | Prompt supaya AI menulis seperti manusia | Trik cepat | Naskah final, bonus belum dibuat |
+| 001 | Prompt supaya AI menulis seperti manusia | Trik cepat | Slide dan PNG selesai, bonus draf |
 | 002 | Rapikan data Excel berantakan pakai AI | Trik cepat | Naskah final |
 | 003 | 5 prompt wajib untuk admin | Prompt siap salin | Naskah final |
 | 004 | Foto produk dari HP jadi seperti foto studio | AI untuk UMKM | Naskah final, foto dan bonus belum ada |

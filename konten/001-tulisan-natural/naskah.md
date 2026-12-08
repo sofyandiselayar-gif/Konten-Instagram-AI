@@ -6,7 +6,7 @@
 - Masalah: tulisan dari AI terdengar kaku dan ketahuan buatan AI.
 - Hasil: satu tambahan perintah bikin tulisan terdengar seperti orang ngobrol.
 - Pemicu: komen kata kunci (NATURAL)
-- Status: naskah final (CLAUDE.md bagian 12), bonus belum dibuat
+- Status: slide dan PNG selesai, bonus.md draf. Caption menunggu persetujuan.
 
 ## Slide
 
