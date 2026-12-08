@@ -6,7 +6,7 @@
 - Masalah: catatan rapat berantakan, jadi tugas dan penanggung jawabnya tidak jelas.
 - Hasil: catatan berubah jadi tabel tugas, penanggung jawab, dan tenggat.
 - Pemicu: tag teman
-- Status: naskah final (CLAUDE.md bagian 12)
+- Status: slide (feed 5 slide + story 3 frame, export/hd). Tunggu: caption disetujui, prompt dites di Claude
 
 ## Slide
 

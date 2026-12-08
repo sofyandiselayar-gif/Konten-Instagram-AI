@@ -383,10 +383,10 @@ Catatan: foto BEFORE, AFTER, dan tiga variasi harus diisi foto asli (produk tema
 | 001 | Prompt supaya AI menulis seperti manusia | Trik cepat | Feed, story, bonus selesai |
 | 002 | Rapikan data Excel berantakan pakai AI | Trik cepat | Feed dan story selesai |
 | 003 | 5 prompt wajib untuk admin | Prompt siap salin | Naskah final |
-| 004 | Foto produk dari HP jadi seperti foto studio | AI untuk UMKM | Naskah final, foto dan bonus belum ada |
-| 005 | Catatan rapat jadi daftar tugas | Trik cepat | Naskah final |
-| 006 | Bikin laporan bulanan dalam 3 menit | Before-after | Ide |
-| 007 | Caption jualan yang bikin orang mau beli | AI untuk UMKM | Ide |
+| 004 | Foto produk dari HP jadi seperti foto studio | AI untuk UMKM | Feed, story, bonus selesai (foto contoh AI) |
+| 005 | Catatan rapat jadi daftar tugas | Trik cepat | Feed dan story selesai |
+| 006 | Bikin laporan bulanan dalam 3 menit | Before-after | Naskah |
+| 007 | Caption jualan yang bikin orang mau beli | AI untuk UMKM | Naskah |
 | 008 | Balas komplain pelanggan tetap sopan | Prompt siap salin | Ide |
 | 009 | Kesalahan orang saat pakai AI, dan cara benarnya | Trik cepat | Ide |
 | 010 | Bikin CV yang lolos seleksi pakai AI | Before-after | Ide |

@@ -390,3 +390,7 @@ html:has(body.sorotan), body.sorotan { width: 1080px; height: 1920px; }
   justify-content: center;
 }
 .daftar div { display: flex; align-items: baseline; }
+
+/* Label kecil di pojok kiri bawah foto, misalnya "Foto contoh" untuk foto ilustrasi AI */
+.photo .tag.contoh { top: auto; bottom: 24px; background: var(--white); color: var(--ink); font-size: 22px; padding: 8px 20px; }
+.grid3 .photo .tag.contoh { left: 12px; bottom: 12px; font-size: 16px; letter-spacing: 1.5px; padding: 6px 12px; }
